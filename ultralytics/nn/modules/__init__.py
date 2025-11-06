@@ -60,6 +60,15 @@ from .block import (
     SCDown,
     TorchVision,
 )
+from .color_aware import (
+    ColorAttention,
+    ColorAwareC2PSA,
+    ColorAwareC3k2,
+    ColorChannelAttention,
+    ColorEnhancedConv,
+    ColorSpatialAttention,
+    ColorSpaceConv,
+)
 from .conv import (
     CBAM,
     ChannelAttention,
@@ -137,6 +146,13 @@ __all__ = (
     "CBLinear",
     "ChannelAttention",
     "Classify",
+    "ColorAttention",
+    "ColorAwareC2PSA",
+    "ColorAwareC3k2",
+    "ColorChannelAttention",
+    "ColorEnhancedConv",
+    "ColorSpatialAttention",
+    "ColorSpaceConv",
     "Concat",
     "ContrastiveHead",
     "Conv",
